@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the Zenodo paper."
+title: "Certified near-minimax shifted softplus-polynomial approximations to the Fermi-Dirac integral F_{1/2}, with other orders"
+authors:
+  - family-names: "Barak"
+    given-names: "Moshe"
+date-released: 2026-12-22
+version: "1.0"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25525768
+url: "https://doi.org/10.5281/zenodo.25525768"
+abstract: >-
+  Single elementary formulas, valid for all real eta, approximating the
+  Fermi-Dirac integral F_{1/2}(eta) = -Li_{3/2}(-e^eta). The headline
+  shifted-softplus approximant (six fitted parameters) has Arb-certified
+  maximal relative error at most 9.46043000e-6 on all of R, derivative
+  error at most 4.788926e-5, and is near-minimax in its class.
+keywords:
+  - Fermi-Dirac integral
+  - polylogarithm
+  - elementary approximation
+  - minimax fit
+  - softplus
+  - certified error bound
+  - compact model
