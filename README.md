@@ -1,9 +1,9 @@
 # Certified near-minimax shifted softplus–polynomial approximations to the Fermi–Dirac integral F₁/₂, with other orders
 
-**Moshe Barak** — independent researcher · 22 December 2026 · Version 1.0 · Licence: CC BY 4.0
+**Moshe Barak** — independent researcher · 22 December 2026 · Version 2 (corrected) · Licence: CC BY 4.0
 
-**Paper (Zenodo, open access):** https://doi.org/10.5281/zenodo.25525768
-(record: https://zenodo.org/records/25525768)
+**Paper (Zenodo, open access):** https://doi.org/10.5281/zenodo.25526857
+(record: https://zenodo.org/records/25526857)
 
 This repository is the public code-and-paper mirror for that preprint:
 the paper PDF, the manuscript source, and the full reproducibility
@@ -100,7 +100,7 @@ reproduces the headline bounds above.
 > Moshe Barak, *Certified near-minimax shifted softplus–polynomial
 > approximations to the Fermi–Dirac integral F₁/₂, with other
 > orders*, Zenodo, 22 December 2026.
-> DOI: [10.5281/zenodo.25525768](https://doi.org/10.5281/zenodo.25525768)
+> DOI: [10.5281/zenodo.25526857](https://doi.org/10.5281/zenodo.25526857)
 
 ## AI-use disclosure
 
