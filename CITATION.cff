@@ -5,10 +5,10 @@ authors:
   - family-names: "Barak"
     given-names: "Moshe"
 date-released: 2026-12-22
-version: "1.0"
+version: "2.0"
 license: CC-BY-4.0
-doi: 10.5281/zenodo.25525768
-url: "https://doi.org/10.5281/zenodo.25525768"
+doi: 10.5281/zenodo.25526857
+url: "https://doi.org/10.5281/zenodo.25526857"
 abstract: >-
   Single elementary formulas, valid for all real eta, approximating the
   Fermi-Dirac integral F_{1/2}(eta) = -Li_{3/2}(-e^eta). The headline
